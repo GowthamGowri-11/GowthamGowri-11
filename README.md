@@ -30,6 +30,8 @@ $ current_focus
 ✓ MERN Stack
 ✓ System Design
 ✓ Machine Learning
+✓ Gen AI 
+✓ LLM
 
 $ currently_building
 
@@ -80,7 +82,7 @@ $ currently_building
 <img src="https://img.shields.io/badge/Codeforces-Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
 </a>
 
-<a href="https://atcoder.jp/users/gowtham_11">
+<a href="https://atcoder.jp/users/GowthamGowri">
 <img src="https://img.shields.io/badge/AtCoder-Profile-00599C?style=for-the-badge"/>
 </a>
 
@@ -286,30 +288,38 @@ AI-Based Intrusion Detection System.
 ## 🏆 Achievements
 
 ```text
-🏅 1250+ Coding Problems Solved
+
+🏅 Data Guardian is selected for the pattend from the VIDHYA INCUBATION
+
+🏅 Paper Buddy Project in secured 5th position in National Level Hackathon 
+
+🏅 1400+ Coding Problems Solved
 
 🏅 1400+ CodeChef Rating
 
-🏅 1400+ LeetCode Rating
+🏅 1700+ LeetCode Rating
 
-🏅 Top 15 Among 400+ Students
+🏅 Top 10 in Among 400+ Students on Internal Hackathon 
 
-🏅 100+ Coding Contests
+🏅 130+ Coding Contests
 
 🏅 Freelance Software Developer
+
 ```
 
 ---
 
 ## 📜 Certifications
 
-✅ NPTEL DBMS (Elite + Gold)
+✅ NPTEL Cloud Computing ( Elite + Silver )
 
-✅ NPTEL Java Programming (Elite + Gold)
+✅ NPTEL DBMS ( Elite )
 
-✅ NPTEL Programming in Java
+✅ NPTEL Java Programming ( Elite + Gold )
 
 ✅ NPTEL Problem Solving in C
+
+✅ Artificial Intelligence & Essentials 
 
 ✅ Cisco Python Essentials 1 & 2
 
